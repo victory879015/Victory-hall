@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victory Hall - Sewa Lapangan Badminton Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #111827;
+            color: #e5e7eb;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .dark-card {
+            background-color: #1f2937;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+        .dark-card:hover {
+            transform: translateY(-5px);
+        }
+        .accent-color {
+            color: #10b981;
+        }
+        .btn-primary {
+            background-color: #10b981;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #059669;
+            transform: translateY(-2px);
+        }
+        .time-slot {
+            background-color: #374151;
+            transition: all 0.2s ease;
+        }
+        .time-slot:hover {
+            background-color: #4b5563;
+            cursor: pointer;
+        }
+        .selected {
+            background-color: #10b981;
+            color: white;
+        }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(17,24,39,0.95));
+        }
+        .testimonial-card {
+            background-color: #1f2937;
+            border-left: 4px solid #10b981;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-gray-900 py-4 px-6 fixed w-full z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-medal accent-color text-2xl"></i>
+                <a href="#" class="text-xl font-bold text-white">VICTORY <span class="accent-color">HALL</span></a>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-300 hover:text-white transition">Beranda</a>
+                <a href="#facilities" class="text-gray-300 hover:text-white transition">Fasilitas</a>
+                <a href="#pricing" class="text-gray-300 hover:text-white transition">Harga</a>
+                <a href="#booking" class="text-gray-300 hover:text-white transition">Booking</a>
+                <a href="#contact" class="text-gray-300 hover:text-white transition">Kontak</a>
+            </div>
+            <button class="md:hidden text-gray-300">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-20 h-screen flex items-center">
+        <img src="https://drive.google.com/file/d/1BEyKIFiT9PiX6zE-fkG4No5Ghpbse9TZ/view?usp=sharing" alt="Lapangan badminton profesional dengan penerangan modern dan lantai Vinyl warna hijau" class="absolute inset-0 w-full h-full object-cover" />
+        <div class="hero-overlay absolute inset-0"></div>
+        <div class="relative z-10 max-w-6xl mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">BERMAIN DI <span class="accent-color">VICTORY HALL</span></h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Lapangan badminton premium dengan standar internasional untuk pengalaman bermain terbaik.</p>
+            <a href="#booking" class="btn-primary py-3 px-8 rounded-full font-semibold inline-block">Book Sekarang</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">KENAPA MEMILIH <span class="accent-color">VICTORY HALL</span>?</h2>
+                <p class="max-w-2xl mx-auto text-gray-400">Kami memberikan pengalaman bermain badminton yang tak terlupakan dengan fasilitas terbaik.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="dark-card p-8 text-center">
+                    <div class="text-4xl mb-4 accent-color">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Lantai Berkualitas</h3>
+                    <p class="text-gray-400">Lantai Vinyl dengan bantalan untuk mengurangi risiko cedera dan nyaman untuk bermain lama.</p>
+                </div>
+                <div class="dark-card p-8 text-center">
+                    <div class="text-4xl mb-4 accent-color">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Penerangan Profesional</h3>
+                    <p class="text-gray-400">Sistem pencahayaan LED khusus olahraga dengan intensitas sempurna dan tanpa silau.</p>
+                </div>
+                <div class="dark-card p-8 text-center">
+                    <div class="text-4xl mb-4 accent-color">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Jam Operasional Luas</h3>
+                    <p class="text-gray-400">Buka setiap hari dari jam 10.00 - 22.00, memberikan fleksibilitas waktu bermain.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">FASILITAS <span class="accent-color">KAMI</span></h2>
+                <p class="max-w-2xl mx-auto text-gray-400">4 lapangan premium dengan standar internasional untuk berbagai kebutuhan.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Court 1 -->
+                <div class="dark-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://drive.google.com/file/d/15l1WY8u5q-7-uWRppOC8f5IuCe9i6tot/view?usp=sharing" alt="Lapangan badminton 1 dengan lantai Vinyl dan garis putih cerah" class="w-full h-48 object-cover" />
+                        <div class="absolute bottom-0 left-0 bg-black bg-opacity-70 text-white px-4 py-2 font-bold">Lapangan 1</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-gray-400"><i class="fas fa-users mr-2"></i> Max 6 orang</span>
+                            <span class="font-bold accent-color">Rp50.000/jam</span>
+                        </div>
+                        <ul class="text-gray-400 space-y-2">
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Lantai Vinyl premium</li>
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Pencahayaan LED</li>
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Area istirahat</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Court 2 -->
+                <div class="dark-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://drive.google.com/file/d/1tHmSS9cgNA9XSMWVrRfO0vg4Ah6PxT_i/view?usp=sharing" alt="Lapangan badminton 2 dengan dinding putih bersih dan lampu sorot profesional" class="w-full h-48 object-cover" />
+                        <div class="absolute bottom-0 left-0 bg-black bg-opacity-70 text-white px-4 py-2 font-bold">Lapangan 2</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-gray-400"><i class="fas fa-users mr-2"></i> Max 6 orang</span>
+                            <span class="font-bold accent-color">Rp50.000/jam</span>
+                        </div>
+                        <ul class="text-gray-400 space-y-2">
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Lantai Vinyl premium</li>
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Pencahayaan LED</li>
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Area istirahat</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Court 3 -->
+                <div class="dark-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://drive.google.com/file/d/1_pYqCPZ_JwySGveOVHoWHwyl00hcD0bB/view?usp=sharing" alt="Lapangan badminton 3 dengan aksesoris lengkap dan tiang net yang kokoh" class="w-full h-48 object-cover" />
+                        <div class="absolute bottom-0 left-0 bg-black bg-opacity-70 text-white px-4 py-2 font-bold">Lapangan 3</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-gray-400"><i class="fas fa-users mr-2"></i> Max 6 orang</span>
+                            <span class="font-bold accent-color">Rp50.000/jam</span>
+                        </div>
+                        <ul class="text-gray-400 space-y-2">
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Lantai Vinyl premium</li>
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Pencahayaan LED</li>
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Area istirahat</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Court 4 -->
+                <div class="dark-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://drive.google.com/file/d/1V-YlD9W5FXYkg5TJ6PXratiZNIb-xfGY/view?usp=sharing" alt="Lapangan badminton 4 dengan jalur evakuasi jelas dan pencahayaan merata" class="w-full h-48 object-cover" />
+                        <div class="absolute bottom-0 left-0 bg-black bg-opacity-70 text-white px-4 py-2 font-bold">Lapangan 4</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-gray-400"><i class="fas fa-users mr-2"></i> Max 6 orang</span>
+                            <span class="font-bold accent-color">Rp50.000/jam</span>
+                        </div>
+                        <ul class="text-gray-400 space-y-2">
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Lantai Vinyl premium</li>
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Pencahayaan LED</li>
+                            <li><i class="fas fa-check-circle accent-color mr-2"></i> Area istirahat</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">BOOKING <span class="accent-color">LAPANGAN</span></h2>
+                <p class="max-w-2xl mx-auto text-gray-400">Pesan lapangan favorit Anda sekarang secara online.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="dark-card p-8">
+                    <h3 class="text-xl font-bold mb-6 text-center">JADWAL KETERSEDIAAN</h3>
+                    <div class="mb-6">
+                        <label class="block text-gray-400 mb-2">Pilih Tanggal</label>
+                        <input type="date" class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-400 mb-2">Pilih Lapangan</label>
+                        <select class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                            <option value="">-- Pilih Lapangan --</option>
+                            <option value="1">Lapangan 1</option>
+                            <option value="2">Lapangan 2</option>
+                            <option value="3">Lapangan 3</option>
+                            <option value="4">Lapangan 4</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 mb-2">Pilih Waktu</label>
+                        <div class="grid grid-cols-3 gap-2">
+                            <div class="time-slot text-center py-2 rounded">10.00</div>
+                            <div class="time-slot text-center py-2 rounded">11.00</div>
+                            <div class="time-slot text-center py-2 rounded">12.00</div>
+                            <div class="time-slot text-center py-2 rounded">13.00</div>
+                            <div class="time-slot text-center py-2 rounded">14.00</div>
+                            <div class="time-slot text-center py-2 rounded">15.00</div>
+                            <div class="time-slot text-center py-2 rounded">16.00</div>
+                            <div class="time-slot text-center py-2 rounded">17.00</div>
+                            <div class="time-slot text-center py-2 rounded">18.00</div>
+                            <div class="time-slot text-center py-2 rounded">19.00</div>
+                            <div class="time-slot text-center py-2 rounded">20.00</div>
+                            <div class="time-slot text-center py-2 rounded">21.00</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dark-card p-8">
+                    <h3 class="text-xl font-bold mb-6 text-center">FORM PEMESANAN</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-gray-400 mb-2">Nama Lengkap</label>
+                            <input type="text" class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-2">Nomor Telepon</label>
+                            <input type="tel" class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-2">Email</label>
+                            <input type="email" class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-2">Paket</label>
+                            <select class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                                <option value="">-- Pilih Paket --</option>
+                                <option value="1">Reguler (Rp50.000/jam)</option>
+                                <option value="2">Paket 5 Jam (Rp225.000)</option>
+                                <option value="3">Paket Kelompok (Rp400.000)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-2">Catatan Tambahan</label>
+                            <textarea class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white"></textarea>
+                        </div>
+                        <button class="btn-primary w-full py-3 rounded font-semibold mt-4">Konfirmasi Pemesanan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">APA KATA <span class="accent-color">MEREKA</span>?</h2>
+                <p class="max-w-2xl mx-auto text-gray-400">Testimoni dari pelanggan puas Victory Hall.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/59384d67-11ba-4e2e-aaa9-2fa4c4712210.png" alt="Foto Rudi Setiawan, pengusaha 35 tahun dengan kemeja formal" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Rudi Setiawan</h4>
+                            <div class="flex accent-color">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"Lapangannya sangat nyaman dengan lantai yang empuk. Pencahayaan juga sangat bagus, tidak membuat mata cepat lelah."</p>
+                </div>
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c832655d-454e-488f-bfe5-29b7c860124e.png" alt="Foto Anita Wulandari, atlet badminton berusia 28 tahun dengan kaos olahraga" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Anita Wulandari</h4>
+                            <div class="flex accent-color">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"Saya sering latihan di sini untuk persiapan turnamen. Lapangannya benar-benar memenuhi standar pertandingan."</p>
+                </div>
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3981d5b9-d5e1-4476-942a-a640d8297ff3.png" alt="Foto Bambang Susanto, karyawan 45 tahun dengan senyum ramah" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Bambang Susanto</h4>
+                            <div class="flex accent-color">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"Tempat favorit saya bermain badminton bersama rekan kantor. Harganya terjangkau untuk kualitas yang diberikan."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">HUBUNGI <span class="accent-color">KAMI</span></h2>
+                <p class="max-w-2xl mx-auto text-gray-400">Kami siap menjawab pertanyaan Anda kapan saja.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6">INFORMASI KONTAK</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 accent-color mr-4"></i>
+                            <div>
+                                <h4 class="font-bold">Alamat</h4>
+                                <p class="text-gray-400">Jl. Karang Mulia, Biak</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-clock mt-1 accent-color mr-4"></i>
+                            <div>
+                                <h4 class="font-bold">Jam Operasional</h4>
+                                <p class="text-gray-400">Setiap Hari: 10.00 - 22.00 WIB</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1 accent-color mr-4"></i>
+                            <div>
+                                <h4 class="font-bold">Telepon</h4>
+                                <p class="text-gray-400">0813-3100-6868</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope mt-1 accent-color mr-4"></i>
+                            <div>
+                                <h4 class="font-bold">Email</h4>
+                                <p class="text-gray-400">victory979015@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-xl font-bold mb-6 mt-8">SOCIAL MEDIA</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-6">KIRIM PESAN</h3>
+                    <form>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-gray-400 mb-2">Nama</label>
+                                <input type="text" class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 mb-2">Email</label>
+                                <input type="email" class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <label class="block text-gray-400 mb-2">Subjek</label>
+                            <input type="text" class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white">
+                        </div>
+                        <div class="mt-4">
+                            <label class="block text-gray-400 mb-2">Pesan</label>
+                            <textarea class="w-full bg-gray-700 border border-gray-600 rounded py-2 px-4 text-white h-32"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary py-2 px-6 rounded font-semibold mt-4 inline-block">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fas fa-medal accent-color text-2xl"></i>
+                        <a href="#" class="text-xl font-bold text-white">VICTORY <span class="accent-color">HALL</span></a>
+                    </div>
+                    <p class="text-gray-400">Lapangan badminton premium dengan fasilitas terbaik di Jakarta.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">NAVIGASI</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Beranda</a></li>
+                        <li><a href="#facilities" class="text-gray-400 hover:text-white transition">Fasilitas</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-white transition">Harga</a></li>
+                        <li><a href="#booking" class="text-gray-400 hover:text-white transition">Booking</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">KONTAK</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i class="fas fa-map-marker-alt mr-2 accent-color"></i> Jl. Karang Mulia, Biak</li>
+                        <li class="flex items-center"><i class="fas fa-phone-alt mr-2 accent-color"></i> 0813-3100-6868</li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-2 accent-color"></i> victory879015@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 Victory Hall. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Time slot selection
+        document.querySelectorAll('.time-slot').forEach(slot => {
+            slot.addEventListener('click', function() {
+                document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+        
+        // Mobile menu toggle (placeholder functionality)
+        document.querySelector('.fa-bars').addEventListener('click', function() {
+            alert('Menu mobile akan ditampilkan di sini');
+        });
+    </script>
+</body>
+</html>
+
